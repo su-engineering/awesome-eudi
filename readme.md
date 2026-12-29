@@ -174,6 +174,7 @@ The large-scale pilots are where the ARF meets real use cases. Their outputs are
 ### .NET
 
 - [tessio-verifier](https://github.com/tripledownab/tessio-verifier) - Relying-party verifier for OpenID4VP 1.0 with DCQL, SD-JWT VC and ISO 18013-5 mdoc, over the redirect flow or the Digital Credentials API, with Longfellow age proofs; on NuGet.
+- [zeroproofly](https://github.com/magna-nz/zeroproofly) - Issuer and verifier for a single fact such as age_over_18 with Longfellow zero-knowledge proofs, over OpenID4VCI, OpenID4VP and the Digital Credentials API; reads the EU age verification trusted list.
 
 ## Age Verification
 
