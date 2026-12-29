@@ -26,6 +26,7 @@ Contributions are welcome. See [contributing.md](contributing.md) for what belon
   - [JavaScript and TypeScript](#javascript-and-typescript)
   - [Python](#python)
   - [Rust](#rust)
+  - [.NET](#net)
 - [Age Verification](#age-verification)
 - [Testing and Conformance](#testing-and-conformance)
 - [Trust Infrastructure](#trust-infrastructure)
@@ -169,6 +170,10 @@ The large-scale pilots are where the ARF meets real use cases. Their outputs are
 - [one-core](https://github.com/procivis/one-core) - Credential engine covering the mandated formats.
 - [eudi-rust-core](https://github.com/blockhousetech/eudi-rust-core) - Rust building blocks for EUDI wallet components.
 - [openid4vc](https://github.com/impierce/openid4vc) - Rust implementation of the OpenID4VC family.
+
+### .NET
+
+- [tessio-verifier](https://github.com/tripledownab/tessio-verifier) - Relying-party verifier for OpenID4VP 1.0 with DCQL, SD-JWT VC and ISO 18013-5 mdoc, over the redirect flow or the Digital Credentials API, with Longfellow age proofs; on NuGet.
 
 ## Age Verification
 
